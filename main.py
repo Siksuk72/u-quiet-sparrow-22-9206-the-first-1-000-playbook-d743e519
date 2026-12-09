@@ -1,5 +1,6 @@
 """Write one short playbook for making $1,000 in the first week with an AI agent."""
 
+# Second-pass note: the math is 2 x ($150 setup + $250 first month) + $200 deposit = $1,000.
 import os
 
 TEXT = (
